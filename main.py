@@ -15,7 +15,7 @@ max_history = 10
 
 def create_client() -> tuple[OpenAI, str]:
     load_dotenv()
-    model = os.getenv("LLM_MODEL","glm-5.3-flash")
+    model = os.getenv("LLM_MODEL","deepseek-v4.1-flash")
     api_key = os.getenv("LLM_API_KEY")
     base_url = os.getenv("LLM_BASE_URL")
     if not api_key or not base_url: raise ValueError("Missing api_key or base_url")
