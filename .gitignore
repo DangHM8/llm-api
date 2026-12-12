@@ -13,3 +13,6 @@ wheels/
 .env
 .env.local
 
+
+# Ghi chú cá nhân
+CHECKLIST.md
